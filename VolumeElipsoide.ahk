@@ -27,11 +27,12 @@ VolumeElipsoide() {
     n2 := Number(StrReplace(m[2], ",", "."))
     n3 := Number(StrReplace(m[3], ",", "."))
     unidade := m[4] != "" ? m[4] : "cm"
+    medidaTexto := m[4] != "" ? textoAparado : textoAparado " cm"
 
     volume := n1 * n2 * n3 * 0.5236
     volumeTexto := StrReplace(Format("{:.1f}", volume), ".", ",")
 
-    novoTexto := textoAparado ", com volume de " volumeTexto " " unidade "³"
+    novoTexto := medidaTexto ", com volume de " volumeTexto " " unidade "³"
 
     A_Clipboard := novoTexto          ; atribuição a A_Clipboard é síncrona
     Send("^v")
