@@ -16,6 +16,18 @@ Depois de `Alt+V`:
 3,2 x 2,1 x 1,9 cm, com volume de 6,7 cm³
 ```
 
+Sem unidade informada, o `cm` assumido é anexado tanto à medida quanto ao volume:
+
+```
+3,2 x 2,1 x 1,9
+```
+
+Depois de `Alt+V`:
+
+```
+3,2 x 2,1 x 1,9 cm, com volume de 6,7 cm³
+```
+
 ## Pré-requisitos
 
 - Windows
@@ -43,7 +55,7 @@ Depois de `Alt+V`:
 
 Exemplos válidos: `3,2 x 2,1 x 1,9 cm`, `3.2x2.1x1.9mm`, `12 X 8 X 5 m`, `3,2 x 2,1 x 1,9` (sem unidade → `cm`).
 
-O texto original é preservado exatamente como digitado (separador decimal, espaçamento e unidade não são alterados) — apenas o volume é acrescentado ao final.
+Quando uma unidade é informada, o texto original é preservado exatamente como digitado (separador decimal, espaçamento e unidade não são alterados) — apenas o volume é acrescentado ao final. Quando **nenhuma** unidade é informada, o `cm` assumido é anexado ao final da medida (além de aparecer no volume).
 
 ### Texto fora do padrão
 
